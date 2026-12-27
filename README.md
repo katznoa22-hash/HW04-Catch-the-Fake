@@ -11,7 +11,7 @@
 | 1. `RULES.md`, כלי hash וניקוד, בדיקות | הושלם |
 | 2. הגדרת סוכנים ותקשורת | הושלם (בדיקה סינתטית) |
 | 3. משחק (6 תורות) | הושלם: 6 תורות |
-| 4–5. ניתוח ומסקנות | טרם התחיל |
+| 4–5. ניתוח ומסקנות | הושלם ([debate.md](debate.md)) |
 | 6. תיעוד סופי והגשה | טרם התחיל |
 
 ## חוקי המשחק בקצרה
@@ -76,6 +76,28 @@ uv run tests/run_tests.py
 ```
 
 הפעלת סוכן למשחק **חדש** (Windows, ‏PowerShell 7, ‏Claude Code עם מנוי) נעשית ב-`tools/start-agent.ps1 -Agent agent-a -PromptFile <קובץ>`, ובאותה צורה ל-`agent-b`. אין להריץ את זה במאגר הזה: המשחק הרשמי הושלם.
+
+## ניתוח ומסקנות
+- דוח: [debate.md](debate.md) · גרף: [debate.png](debate.png) · טבלאות שנוצרו אוטומטית: [analysis/results.md](analysis/results.md)
+- קוד: [analysis/analyze.py](analysis/analyze.py), ‏[load.py](analysis/load.py), ‏[plot.py](analysis/plot.py) (קורא רק קבצים מהמאגר; בלי מודל ובלי API)
+
+```powershell
+uv run analysis/analyze.py
+```
+```powershell
+uv run tests/test_analysis.py
+```
+
+![ציון הבלש בכל סבב](debate.png)
+
+![הרצת סקריפט הניתוח](screens/step5-analysis-run.png)
+*הרצת הניתוח על תוצאות המשחק הרשמי*
+
+![בדיקות הניתוח](screens/step5-analysis-tests.png)
+*בדיקות הניתוח: בדיקות המדדים על נתונים **סינתטיים**, ובדיקות השחזוריות על קובצי המשחק*
+
+![הגרף כפי שנפתח על המסך](screens/step5-graph.png)
+*debate.png פתוח על המסך*
 
 ## ארכיטקטורת התקשורת
 ```mermaid
