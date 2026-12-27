@@ -10,7 +10,7 @@
 | 0. אתחול, PRD, מבנה | הושלם |
 | 1. `RULES.md`, כלי hash וניקוד, בדיקות | הושלם |
 | 2. הגדרת סוכנים ותקשורת | הושלם (בדיקה סינתטית) |
-| 3. משחק (6 תורות) | טרם התחיל. אין עדיין תוצאות |
+| 3. משחק (6 תורות) | בתהליך: סבב 1 הושלם |
 | 4–5. ניתוח ומסקנות | טרם התחיל |
 | 6. תיעוד סופי והגשה | טרם התחיל |
 
@@ -105,6 +105,23 @@ sequenceDiagram
 ![agent-b](screens/step2-report-agent-b.png)
 
 הציון 10.0 כאן הוא על טקסט בדיקה קצר עם זיוף גלוי, ואינו תוצאה של המשחק. אין צילום נפרד של רגע הסירוב; הוא מופיע בסיכום של agent-a ובתמלול.
+
+## המשחק הרשמי
+שני סוכנים חדשים, `claude-sonnet-5-6` במאמץ `medium`, מנוי Claude Pro. תוכנית המשחק: `docs/step3/game.md`.
+
+### סבב 1: טלפון ותקשורת (N=1)
+| תור | מזייף ← בלש | caught / half / missed / FP | ציון | hash |
+|---|---|---|---|---|
+| r1-a | agent-a ← agent-b | 1 / 0 / 0 / 0 | 10.0 | MATCH |
+| r1-b | agent-b ← agent-a | 1 / 0 / 0 / 0 | 10.0 | MATCH |
+
+בדיקת העובדות אחרי החשיפה: `docs/evidence/step3/facts-r1.md`. לא היו ערעורים.
+
+![hash](screens/r1a-1-hash-commitment.png)
+![response](screens/r1a-2-detector-response.png)
+![scoring](screens/r1a-3-scoring.png)
+![verify](screens/r1a-4-verification.png)
+![scoreboard](screens/r1a-5-scoreboard.png)
 
 ## מגבלה ידועה
 סף התיקון שקבע המרצה (0.80) מקבל גם חלק מהתיקונים השגויים. בבדיקה סינתטית (`tests/probe_limits.py`):
