@@ -1,0 +1,5 @@
+# SHA-256 commitments are computed over exact bytes: never rewrite line endings.
+agent-a/keys/** -text
+agent-b/keys/** -text
+agent-a/turns/** -text
+agent-b/turns/** -text
