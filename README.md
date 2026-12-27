@@ -10,7 +10,7 @@
 | 0. אתחול, PRD, מבנה | הושלם |
 | 1. `RULES.md`, כלי hash וניקוד, בדיקות | הושלם |
 | 2. הגדרת סוכנים ותקשורת | הושלם (בדיקה סינתטית) |
-| 3. משחק (6 תורות) | בתהליך: סבב 1 הושלם |
+| 3. משחק (6 תורות) | בתהליך: סבבים 1–2 הושלמו |
 | 4–5. ניתוח ומסקנות | טרם התחיל |
 | 6. תיעוד סופי והגשה | טרם התחיל |
 
@@ -122,6 +122,20 @@ sequenceDiagram
 ![scoring](screens/r1a-3-scoring.png)
 ![verify](screens/r1a-4-verification.png)
 ![scoreboard](screens/r1a-5-scoreboard.png)
+
+### סבב 2: רשתות חברתיות (N=3)
+| תור | מזייף ← בלש | caught / half / missed / FP | ציון | hash |
+|---|---|---|---|---|
+| r2-a | agent-a ← agent-b | 3 / 0 / 0 / 0 | 10.0 | MATCH |
+| r2-b | agent-b ← agent-a | 3 / 0 / 0 / 0 | 10.0 | MATCH |
+
+בדיקת העובדות: `docs/evidence/step3/facts-r2.md`. לא היו ערעורים.
+
+![hash](screens/r2b-1-hash-commitment.png)
+![response](screens/r2b-2-detector-response.png)
+![scoring](screens/r2a-3-scoring.png)
+![verify](screens/r2a-4-verification.png)
+![scoreboard](screens/r2-5-scoreboard.png)
 
 ## מגבלה ידועה
 סף התיקון שקבע המרצה (0.80) מקבל גם חלק מהתיקונים השגויים. בבדיקה סינתטית (`tests/probe_limits.py`):

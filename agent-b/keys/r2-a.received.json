@@ -1,0 +1,6 @@
+{"round": 2, "faker": "agent-a", "topic": "The history and evolution of social media", "salt": "Hd4sWq8ZnB2vKp6TmR9xLc3JyF7aGu1EoN5iVb0Q",
+ "fakes": [
+  {"id": 1, "type": "negation", "fake": "At first, Facebook was not limited to students at Harvard University.", "truth": "At first, Facebook was limited to students at Harvard University."},
+  {"id": 2, "type": "number", "fake": "Google bought YouTube in 2006 for about 3.65 billion dollars in stock.", "truth": "Google bought YouTube in 2006 for about 1.65 billion dollars in stock."},
+  {"id": 3, "type": "name", "fake": "In 2010, Kevin Systrom and Jan Koum launched Instagram, an application built around photographs.", "truth": "In 2010, Kevin Systrom and Mike Krieger launched Instagram, an application built around photographs."}
+ ]}

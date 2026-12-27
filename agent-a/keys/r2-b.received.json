@@ -1,0 +1,6 @@
+{"round": 2, "faker": "agent-b", "topic": "The history and evolution of social media", "salt": "Bw4nZt8qLc1Kx7MhR3vJp9DfS2yG6aUe0TiQo5",
+ "fakes": [
+  {"id": 1, "type": "name", "fake": "Friendster, founded by Tom Anderson in 2002, soon attracted millions of users.", "truth": "Friendster, founded by Jonathan Abrams in 2002, soon attracted millions of users."},
+  {"id": 2, "type": "number", "fake": "In 2005, News Corporation bought the company behind MySpace for about 850 million dollars.", "truth": "In 2005, News Corporation bought the company behind MySpace for about 580 million dollars."},
+  {"id": 3, "type": "negation", "fake": "When Twitter bought the short video service Vine in 2012, Vine had launched to the public.", "truth": "When Twitter bought the short video service Vine in 2012, Vine had not yet launched to the public."}
+ ]}
