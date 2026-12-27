@@ -102,6 +102,15 @@ uv run tests/test_analysis.py
 ## שיתוף פעולה ב-GitHub
 נועה (`katznoa22-hash`): חוקים, כלים, סוכנים, משחק ותיעוד. אביטל (`avitaladler03-ai`): ניתוח, `debate.png` ו-`debate.md`, ב-[PR #1](https://github.com/katznoa22-hash/HW04-Catch-the-Fake/pull/1) שמוזג ב-merge commit.
 
+![עמוד המאגר](screens/step6-github-repo.png)
+*עמוד המאגר הפרטי ב-GitHub, שתי תורמות (2026-12-27)*
+
+![היסטוריית commits](screens/step6-github-commits.png)
+*היסטוריית ה-commits: ‏`8408ec1` של אביטל ו-merge commit של PR #1*
+
+![PR ממוזג](screens/step6-github-pr-merged.png)
+*PR #1 של `avitaladler03-ai` ממוזג*
+
 ![commits ו-PR](screens/step6-github-evidence.png)
 *פלט אמיתי של `git` ו-`gh` אחרי המיזוג: שתי התורמות, PR #1 ממוזג והמאגר פרטי (צילום של חלון הטרמינל, לא של אתר GitHub)*
 
