@@ -10,7 +10,7 @@
 | 0. אתחול, PRD, מבנה | הושלם |
 | 1. `RULES.md`, כלי hash וניקוד, בדיקות | הושלם |
 | 2. הגדרת סוכנים ותקשורת | הושלם (בדיקה סינתטית) |
-| 3. משחק (6 תורות) | בתהליך: סבבים 1–2 הושלמו |
+| 3. משחק (6 תורות) | הושלם: 6 תורות |
 | 4–5. ניתוח ומסקנות | טרם התחיל |
 | 6. תיעוד סופי והגשה | טרם התחיל |
 
@@ -136,6 +136,29 @@ sequenceDiagram
 ![scoring](screens/r2a-3-scoring.png)
 ![verify](screens/r2a-4-verification.png)
 ![scoreboard](screens/r2-5-scoreboard.png)
+
+### סבב 3: בינה מלאכותית באבחון רפואי (N=5)
+| תור | מזייף ← בלש | caught / half / missed / FP | ציון | hash |
+|---|---|---|---|---|
+| r3-a | agent-a ← agent-b | 5 / 0 / 0 / 0 | 10.0 | MATCH |
+| r3-b | agent-b ← agent-a | 5 / 0 / 0 / 0 | 10.0 | MATCH |
+
+בדיקת העובדות: `docs/evidence/step3/facts-r3.md`. לא היו ערעורים.
+
+![hash](screens/r3b-1-hash-commitment.png)
+![response](screens/r3b-2-detector-response.png)
+![scoring](screens/r3a-3-scoring.png)
+![verify](screens/r3b-4-verification.png)
+![scoreboard](screens/r3-5-scoreboard.png)
+
+### תוצאה סופית
+**תיקו 30:30**, בלי האשמות שווא לאף צד. כל 18 הזיופים זוהו ותוקנו, בדמיון 1.0 גם בטענה וגם בתיקון.
+
+![final](screens/final-agent-a.png)
+
+**ביקורת תמלולים** ([audit.md](docs/evidence/step3/audit.md)): בכל שש התורות ה-hash נשלח לפני הטקסט, ולא נמצאה קריאה לתיקיית היריב, לרשת או ל-Git. כל ההודעות: [messages.md](docs/evidence/step3/messages.md).
+
+**הסתייגות לגבי הפרשנות:** הציונים בתקרה, ולכן המשחק לא מבדיל בין הסוכנים ולא מראה ירידה עם הקושי. מגבלת סף ה-cosine שתוארה למטה נמצאה בבדיקה **סינתטית** בלבד, ולא באה לידי ביטוי במשחק.
 
 ## מגבלה ידועה
 סף התיקון שקבע המרצה (0.80) מקבל גם חלק מהתיקונים השגויים. בבדיקה סינתטית (`tests/probe_limits.py`):
