@@ -11,3 +11,4 @@
 |---|---|
 | ב-Git Bash הפקודה `python` מפנה לקיצור של Microsoft Store ולא מריצה Python | שימוש ב-`py -3.13` או ב-`uv run` |
 | `sentence-transformers` לא מותקן ב-Python המערכתי | אין צורך: `uv run` משתמש בסביבה ובמודל מהמטמון המקומי |
+| GitHub דחה את ה-push הראשון (GH007, הגנת אימייל פרטי) | הוגדר במאגר הזה בלבד אימייל `noreply` של GitHub, וה-commit תוקן לפני הדחיפה |
