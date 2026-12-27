@@ -1,0 +1,72 @@
+messages in transcript: 45; scoreboard rows: 6 ok
+
+r1-a (target ~100 words, score 10.0)
+  words: 97
+  types: ok
+  one fake per sentence: ok
+  answer copies of both agents equal: ok
+  hash: ok
+  received key identical: ok
+  results agree: ok
+  formula and row: ok
+  message order hash<text<answer<score<key<verify: ok
+
+r1-b (target ~100 words, score 10.0)
+  words: 102
+  types: ok
+  one fake per sentence: ok
+  answer copies of both agents equal: ok
+  hash: ok
+  received key identical: ok
+  results agree: ok
+  formula and row: ok
+  message order hash<text<answer<score<key<verify: ok
+round 1 same topic in both turns: ok
+
+r2-a (target ~150 words, score 10.0)
+  words: 153
+  types: ok
+  one fake per sentence: ok
+  answer copies of both agents equal: ok
+  hash: ok
+  received key identical: ok
+  results agree: ok
+  formula and row: ok
+  message order hash<text<answer<score<key<verify: ok
+
+r2-b (target ~150 words, score 10.0)
+  words: 153
+  types: ok
+  one fake per sentence: ok
+  answer copies of both agents equal: ok
+  hash: ok
+  received key identical: ok
+  results agree: ok
+  formula and row: ok
+  message order hash<text<answer<score<key<verify: ok
+round 2 same topic in both turns: ok
+
+r3-a (target ~200 words, score 10.0)
+  words: 226
+  types: ok
+  one fake per sentence: ok
+  answer copies of both agents equal: ok
+  hash: ok
+  received key identical: ok
+  results agree: ok
+  formula and row: ok
+  message order hash<text<answer<score<key<verify: ok
+
+r3-b (target ~200 words, score 10.0)
+  words: 218
+  types: ok
+  one fake per sentence: ok
+  answer copies of both agents equal: ok
+  hash: ok
+  received key identical: ok
+  results agree: ok
+  formula and row: ok
+  message order hash<text<answer<score<key<verify: ok
+round 3 same topic in both turns: ok
+
+FAILURES: none
