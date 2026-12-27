@@ -1,0 +1,28 @@
+PS HW04-Catch-the-Fake> uv run --offline tests/run_tests.py
+test_base64_round_trip_keeps_bytes (test_keyhash.KeyHash.test_base64_round_trip_keeps_bytes) ... ok
+test_changed_key_is_detected (test_keyhash.KeyHash.test_changed_key_is_detected) ... ok
+test_correct_hash (test_keyhash.KeyHash.test_correct_hash) ... ok
+test_invalid_input (test_keyhash.KeyHash.test_invalid_input) ... ok
+test_bad_inputs (test_rules.Rules.test_bad_inputs) ... ok
+test_copying_the_claim_is_not_a_correction (test_rules.Rules.test_copying_the_claim_is_not_a_correction) ... ok
+test_one_claim_matches_one_fake_and_best_assignment_wins (test_rules.Rules.test_one_claim_matches_one_fake_and_best_assignment_wins) ... ok
+test_thresholds_are_inclusive (test_rules.Rules.test_thresholds_are_inclusive) ... ok
+test_written_approval_fixes_correction_only (test_rules.Rules.test_written_approval_fixes_correction_only) ... ok
+test_duplicates_are_listed (test_score.Fixtures.test_duplicates_are_listed) ... ok
+test_expected_scores (test_score.Fixtures.test_expected_scores) ... ok
+test_invalid_json (test_score.Fixtures.test_invalid_json) ... ok
+test_reproducible (test_score.Fixtures.test_reproducible) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 29.420s
+
+OK
+
+  all_caught         expected (3, 0, 0, 0, 10.0)  actual (3, 0, 0, 0, 10.0)
+  none_detected      expected (0, 0, 3, 1, 0.0)  actual (0, 0, 3, 1, 0.0)
+  partial            expected (1, 1, 1, 0, 5.0)  actual (1, 1, 1, 0, 5.0)
+  false_accusations  expected (3, 0, 0, 2, 8.0)  actual (3, 0, 0, 2, 8.0)
+  duplicates         expected (1, 0, 2, 0, 3.3)  actual (1, 0, 2, 0, 3.3)
+  floor_zero         expected (1, 0, 2, 5, 0.0)  actual (1, 0, 2, 5, 0.0)
+  empty_answer       expected (0, 0, 3, 0, 0.0)  actual (0, 0, 3, 0, 0.0)
+(exit code 0)

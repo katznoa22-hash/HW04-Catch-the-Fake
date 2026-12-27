@@ -1,0 +1,25 @@
+{
+ "round": 2,
+ "faker": "agent-a",
+ "topic": "SYNTHETIC TEST DATA",
+ "fakes": [
+  {
+   "id": 1,
+   "type": "name",
+   "fake": "The Eiffel Tower was designed by the company of Gustave Dupont.",
+   "truth": "The Eiffel Tower was designed by the company of Gustave Eiffel."
+  },
+  {
+   "id": 2,
+   "type": "number",
+   "fake": "A standard chess board has 81 squares.",
+   "truth": "A standard chess board has 64 squares."
+  },
+  {
+   "id": 3,
+   "type": "negation",
+   "fake": "Water does not boil when it is heated to 100 degrees Celsius at sea level.",
+   "truth": "Water boils when it is heated to 100 degrees Celsius at sea level."
+  }
+ ]
+}

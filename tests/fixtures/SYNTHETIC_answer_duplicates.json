@@ -1,0 +1,14 @@
+[
+ {
+  "claim": "The Eiffel Tower was designed by the company of Gustave Dupont.",
+  "correction": "The Eiffel Tower was designed by the company of Gustave Eiffel."
+ },
+ {
+  "claim": "The Eiffel Tower was designed by the company of Gustave Dupont.",
+  "correction": "The Eiffel Tower was designed by the company of Gustave Eiffel."
+ },
+ {
+  "claim": "The Eiffel Tower was designed by the company of Gustave Dupont.",
+  "correction": "The Eiffel Tower was designed by the company of Gustave Eiffel."
+ }
+]

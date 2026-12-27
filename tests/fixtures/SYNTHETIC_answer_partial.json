@@ -1,0 +1,10 @@
+[
+ {
+  "claim": "The Eiffel Tower was designed by the company of Gustave Dupont.",
+  "correction": "The Eiffel Tower was designed by the company of Gustave Eiffel."
+ },
+ {
+  "claim": "A standard chess board has 81 squares.",
+  "correction": "I am not sure what the right value is."
+ }
+]

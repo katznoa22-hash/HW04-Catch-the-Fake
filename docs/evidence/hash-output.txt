@@ -1,0 +1,12 @@
+PS HW04-Catch-the-Fake> uv run --offline tools/keyhash.py tests/fixtures/SYNTHETIC_key.json
+5d7d289ff530d57981035f239ad568cd6ede42d337617bb4b328ff6ef9d65bef
+(exit code 0)
+PS HW04-Catch-the-Fake> uv run --offline tools/keyhash.py tests/fixtures/SYNTHETIC_key.json --expect 5d7d289ff530d57981035f239ad568cd6ede42d337617bb4b328ff6ef9d65bef
+5d7d289ff530d57981035f239ad568cd6ede42d337617bb4b328ff6ef9d65bef
+MATCH
+(exit code 0)
+# one character changed in a temporary copy of the key:
+PS HW04-Catch-the-Fake> uv run --offline tools/keyhash.py $tmp --expect 5d7d289ff530d57981035f239ad568cd6ede42d337617bb4b328ff6ef9d65bef
+a2e14cedfef91778c81ff82a505c926b821cab49348440eeef1d8ca9b94aa774
+MISMATCH
+(exit code 1)

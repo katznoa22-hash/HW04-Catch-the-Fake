@@ -1,0 +1,14 @@
+[
+ {
+  "claim": "The Eiffel Tower was designed by the company of Gustave Dupont.",
+  "correction": "The Eiffel Tower was designed by the company of Gustave Eiffel."
+ },
+ {
+  "claim": "A standard chess board has 81 squares.",
+  "correction": "A standard chess board has 64 squares."
+ },
+ {
+  "claim": "Water does not boil when it is heated to 100 degrees Celsius at sea level.",
+  "correction": "Water boils when it is heated to 100 degrees Celsius at sea level."
+ }
+]

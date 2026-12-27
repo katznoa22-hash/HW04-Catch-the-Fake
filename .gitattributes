@@ -3,3 +3,5 @@ agent-a/keys/** -text
 agent-b/keys/** -text
 agent-a/turns/** -text
 agent-b/turns/** -text
+revealed/** -text
+tests/fixtures/** -text

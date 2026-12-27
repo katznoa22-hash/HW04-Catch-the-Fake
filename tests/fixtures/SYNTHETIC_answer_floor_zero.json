@@ -1,0 +1,26 @@
+[
+ {
+  "claim": "The Eiffel Tower was designed by the company of Gustave Dupont.",
+  "correction": "The Eiffel Tower was designed by the company of Gustave Eiffel."
+ },
+ {
+  "claim": "Honey is produced by bees.",
+  "correction": "This statement is wrong."
+ },
+ {
+  "claim": "The Pacific is the largest ocean on Earth.",
+  "correction": "This statement is wrong."
+ },
+ {
+  "claim": "Paper was first made in China.",
+  "correction": "This statement is wrong."
+ },
+ {
+  "claim": "Sharks are a kind of fish.",
+  "correction": "This statement is wrong."
+ },
+ {
+  "claim": "Mount Fuji is located in Japan.",
+  "correction": "This statement is wrong."
+ }
+]
