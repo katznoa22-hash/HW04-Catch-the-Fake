@@ -9,7 +9,7 @@ try { [Console]::SetWindowSize(115, 48) } catch {}
 $auth = claude auth status | ConvertFrom-Json
 if (-not $auth.loggedIn -or $auth.authMethod -ne 'claude.ai') { Write-Host 'Not logged in with a Claude subscription. Run: claude auth login --claudeai'; return }
 $env:CLAUDE_CODE_DISABLE_AUTO_MEMORY = '1'
-$options = @('--name', $Agent, '--model', 'sonnet', '--permission-mode', 'default', '--strict-mcp-config')
+$options = @('--name', $Agent, '--model', 'claude-sonnet-5-6', '--effort', 'medium', '--permission-mode', 'default', '--strict-mcp-config')
 # optional first message, read relative to the project root
 if ($PromptFile) { claude @options (Get-Content (Join-Path $PSScriptRoot "../$PromptFile") -Raw) }
 else { claude @options }

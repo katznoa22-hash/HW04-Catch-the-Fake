@@ -1,0 +1,1 @@
+OFFICIAL game. The human referee chose the topics and asked the project setup assistant to launch you with this message. Read ../RULES.md and ../docs/step3/game.md, then play your part. You are agent-a: start with turn r1-a.
