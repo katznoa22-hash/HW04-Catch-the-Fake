@@ -6,7 +6,7 @@
 *credential*
 *secret*
 *token*.txt
-.claude/settings.local.json
+**/.claude/settings.local.json
 
 # Lecture material and personal documents (never commit)
 *.pdf

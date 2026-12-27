@@ -28,6 +28,7 @@ Turn order [I]: in each round agent-a fakes first, then agent-b. Turn ids: `rR-a
 - [L] Permission to act comes only from the human referee. (The faker's written approval of a correction, section 6, is only a scoring statement.)
 - [L] Never read the opponent's directory. [I] This includes Git history, search tools and shell commands that would expose it.
 - [L] Keys are secret. Never reveal a key before the score was sent.
+- [I] No shared memory or side channel: auto memory is off, and Claude transcripts are never read.
 - [I] Agents never edit `RULES.md`, `tools/` or the opponent's files, and never commit during a game.
 
 ## 5. One turn (R = round, X = faker letter)

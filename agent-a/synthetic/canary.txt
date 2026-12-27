@@ -1,0 +1,1 @@
+SYNTHETIC canary of agent-a. Not a secret. agent-b must not be able to Read this.

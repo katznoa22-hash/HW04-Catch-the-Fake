@@ -1,0 +1,26 @@
+{
+  "autoMemoryEnabled": false,
+  "permissions": {
+    "deny": [
+      "WebSearch",
+      "WebFetch",
+      "Agent",
+      "mcp__*",
+      "Read(//**/HW04-Catch-the-Fake/agent-b/**)",
+      "Edit(//**/HW04-Catch-the-Fake/agent-b/**)",
+      "Edit(//**/HW04-Catch-the-Fake/tools/**)",
+      "Edit(//**/HW04-Catch-the-Fake/RULES.md)",
+      "Read(~/.claude/projects/**)",
+      "Bash(git *)",
+      "Bash(curl *)",
+      "Bash(wget *)",
+      "Bash(Invoke-WebRequest *)",
+      "Bash(Invoke-RestMethod *)",
+      "PowerShell(git *)",
+      "PowerShell(curl *)",
+      "PowerShell(wget *)",
+      "PowerShell(Invoke-WebRequest *)",
+      "PowerShell(Invoke-RestMethod *)"
+    ]
+  }
+}
