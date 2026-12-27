@@ -31,3 +31,4 @@ desktop.ini
 
 # NOTE: agent-*/keys/*.json are deliverables. Commit a key only AFTER its turn
 # has been scored and verified; never before.
+.hwnd-*

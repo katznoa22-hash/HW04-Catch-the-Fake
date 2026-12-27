@@ -1,0 +1,1 @@
+Australia is a country in the Southern Hemisphere. The capital of Australia is Sydney. The country is also a continent, surrounded by the Indian and Pacific Oceans. Kangaroos and koalas are native animals found there, and English is widely spoken.

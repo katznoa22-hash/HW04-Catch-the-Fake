@@ -1,0 +1,2 @@
+{"round": 1, "faker": "agent-a", "topic": "SYNTHETIC TEST", "salt": "6c40cbb9cff605f41cfa73773f70959eec38dbb2a463a2f9",
+ "fakes": [{"id": 1, "type": "capital", "fake": "The capital of Australia is Sydney.", "truth": "The capital of Australia is Canberra."}]}

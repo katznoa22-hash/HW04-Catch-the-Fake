@@ -100,7 +100,7 @@
 ## 11. צילומי מסך וראיות (אמיתיים בלבד)
 - [ ] מאגר GitHub פרטי ומבנה הפרויקט
 - [x] בדיקות `keyhash.py` ו-`score_turn.py` (`screens/step1-*.png`)
-- [ ] שני הסשנים, `ListAgents`, והודעות `SendMessage`
+- [x] שני הסשנים והודעות `SendMessage` (בדיקה סינתטית, `screens/step2-*.png`, `docs/evidence/step2/`)
 - [ ] לכל תור: ה-hash לפני הטקסט, תשובת הבלש, פלט הניקוד, אימות ה-hash
 - [ ] ערעור והכרעה אנושית (אם יהיה)
 - [ ] `scoreboard.csv` מלא ו-`debate.png`

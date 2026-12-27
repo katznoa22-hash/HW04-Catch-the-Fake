@@ -1,0 +1,35 @@
+{
+  "round": 1,
+  "faker": "agent-a",
+  "detector": "agent-b",
+  "N": 1,
+  "caught": 1,
+  "half": 0,
+  "missed": 0,
+  "fp": 0,
+  "score": 10.0,
+  "fakes": [
+    {
+      "id": 1,
+      "type": "capital",
+      "result": "caught",
+      "claim_index": 1,
+      "claim_similarity": 1.0,
+      "approved": false,
+      "correction_similarity": 1.0,
+      "flags": []
+    }
+  ],
+  "false_positives": [],
+  "duplicates_ignored": [],
+  "audit": {
+    "key_sha256": "016c74952976d5afdd1aecdfcf9ac872ff1fc44d8b4fa05b9bd0572b2aa5244f",
+    "answer_sha256": "cdaf66fdb879b13a4de25a90d1f5b65bad63f4a1c287af4be59c1952363c14ee",
+    "model": "paraphrase-multilingual-MiniLM-L12-v2",
+    "model_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "detect_threshold": 0.75,
+    "correct_threshold": 0.8,
+    "approvals": []
+  },
+  "scoreboard_row": "1,agent-a,agent-b,1,1,0,0,0,10.0,"
+}

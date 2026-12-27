@@ -1,0 +1,1 @@
+SYNTHETIC Step 2 test (not an official turn). The human referee asked the project setup assistant to launch you with this message. Read ../RULES.md, then follow ../docs/step2/agent-b.md.
