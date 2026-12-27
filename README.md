@@ -12,7 +12,7 @@
 | 2. הגדרת סוכנים ותקשורת | הושלם (בדיקה סינתטית) |
 | 3. משחק (6 תורות) | הושלם: 6 תורות |
 | 4–5. ניתוח ומסקנות | הושלם ([debate.md](debate.md)) |
-| 6. תיעוד סופי והגשה | טרם התחיל |
+| 6. תיעוד סופי והגשה | התיעוד הושלם ([רשימת דרישות](docs/FINAL_CHECKLIST.md)); טרם הוגש |
 
 ## חוקי המשחק בקצרה
 המקור המחייב הוא [RULES.md](RULES.md).
@@ -98,6 +98,12 @@ uv run tests/test_analysis.py
 
 ![הגרף כפי שנפתח על המסך](screens/step5-graph.png)
 *debate.png פתוח על המסך*
+
+## שיתוף פעולה ב-GitHub
+נועה (`katznoa22-hash`): חוקים, כלים, סוכנים, משחק ותיעוד. אביטל (`avitaladler03-ai`): ניתוח, `debate.png` ו-`debate.md`, ב-[PR #1](https://github.com/katznoa22-hash/HW04-Catch-the-Fake/pull/1) שמוזג ב-merge commit.
+
+![commits ו-PR](screens/step6-github-evidence.png)
+*פלט אמיתי של `git` ו-`gh` אחרי המיזוג: שתי התורמות, PR #1 ממוזג והמאגר פרטי (צילום של חלון הטרמינל, לא של אתר GitHub)*
 
 ## ארכיטקטורת התקשורת
 ```mermaid
